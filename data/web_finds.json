@@ -1,61 +1,6 @@
 {
-  "updated": "2026-11-26T06:09:28Z",
+  "updated": "2026-11-30T06:09:39Z",
   "jobs": [
-    {
-      "id": "web-alex-mcintyre-mp-parliamentary-assistant",
-      "source": "Web search",
-      "title": "Parliamentary Assistant",
-      "company": "Alex McIntyre MP (Gloucester)",
-      "location": "London (Westminster office)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£31,000 – £35,000",
-      "posted": "2026-11-10",
-      "closes": "2026-11-27",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100716",
-      "summary": "Alex McIntyre is the Labour MP for Gloucester and this is a permanent post in his Westminster office. The assistant researches parliamentary business, drafts briefings, speeches, press releases and parliamentary questions, and supports casework and communications. They want someone with some experience of politics or writing briefings, strong written communication and Labour values. Applications go by email with a CV and cover letter, interviews are in early December, and the start date is as soon as possible in the New Year.",
-      "first_seen": "2026-11-12",
-      "fit": {
-        "total": 7,
-        "areas": [
-          "Politics & public affairs"
-        ],
-        "pos": [
-          "Research and briefing writing"
-        ],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
-      "id": "web-bridget-phillipson-mp-parliamentary-assistant",
-      "source": "Web search",
-      "title": "Parliamentary Assistant",
-      "company": "Bridget Phillipson MP (Houghton and Sunderland South)",
-      "location": "London (Westminster office)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£33,000",
-      "posted": "2026-11-13",
-      "closes": "2026-11-27",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100744",
-      "summary": "Bridget Phillipson is the Labour MP for Houghton and Sunderland South and this is a permanent full-time post in her Westminster office. The assistant drafts speeches, press releases and briefings, tracks legislation, carries out research and manages the diary and events. They want a proactive writer with strong communication skills and an interest in policy, and parliamentary experience is ideal but not essential. Interviews are the week of 7 December with written tasks, the start is January 2027, and applications go by email.",
-      "first_seen": "2026-11-16",
-      "fit": {
-        "total": 8,
-        "areas": [
-          "Politics & public affairs"
-        ],
-        "pos": [
-          "Briefings, research and communications",
-          "Policy interest"
-        ],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
     {
       "id": "web-runnymede-trust-research-policy-associate",
       "source": "Web search",
@@ -317,6 +262,148 @@
           "Public sector"
         ],
         "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-cavendish-consulting-account-executive-government-relations",
+      "source": "Web search",
+      "title": "Account Executive, Government Relations",
+      "company": "Cavendish Consulting",
+      "location": "London",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "",
+      "posted": "2026-11-26",
+      "closes": "2026-12-18",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100843",
+      "summary": "Cavendish Consulting is a public affairs and corporate affairs consultancy. The account executive monitors political developments, researches policy areas, supports client engagement across political, media and digital channels, and helps write new business pitches. They want someone with experience in politics or policy, such as an MP's office, the civil service or a public affairs agency, which the Home Office placement covers. It is a permanent London role starting as soon as possible, with a competitive salary and applications through the Cavendish website.",
+      "first_seen": "2026-11-30",
+      "fit": {
+        "total": 7,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [
+          "Policy research and client engagement",
+          "Home Office experience counts"
+        ],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-ck-recruit-junior-account-executive-energy-public-affairs",
+      "source": "Web search",
+      "title": "Junior Account Executive, Energy Public Affairs",
+      "company": "A client of CK Recruit (public affairs agency)",
+      "location": "London",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "",
+      "posted": "2026-11-13",
+      "closes": "2026-12-13",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100745",
+      "summary": "This is a public affairs agency that advises energy-sector organisations on policy and net zero issues. The junior account executive supports account teams with policy monitoring, briefing materials, account coordination and stakeholder engagement. They want an early-career candidate with an internship, placement or similar experience in policy, communications or research, plus clear writing. It is a permanent London role, salary depending on experience, and applications go by emailing a CV to the recruiter.",
+      "first_seen": "2026-11-30",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs",
+          "Sustainability & social justice"
+        ],
+        "pos": [
+          "Early-career role",
+          "Briefings and stakeholder engagement"
+        ],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-heat-pump-association-policy-public-affairs-officer",
+      "source": "Web search",
+      "title": "Policy & Public Affairs Officer",
+      "company": "Heat Pump Association UK",
+      "location": "London (hybrid)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£32,000",
+      "posted": "2026-11-23",
+      "closes": "2027-01-04",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100822",
+      "summary": "The Heat Pump Association is a trade body that promotes heat pump use across the UK. The policy and public affairs officer tracks how policymakers think and act on heat pumps and works to improve the policy environment for the sector, alongside a separate communications and membership role. They are looking for someone who can work with senior people from industry and government, and no set years of experience are asked for. It is a permanent 35-hour hybrid role, with remote first interviews in late January and an application webinar on 8 December.",
+      "first_seen": "2026-11-30",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs",
+          "Sustainability & social justice"
+        ],
+        "pos": [
+          "Policy and public affairs",
+          "Net zero focus"
+        ],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-david-reed-mp-constituency-research-officer",
+      "source": "Web search",
+      "title": "Constituency Research Officer",
+      "company": "David Reed MP (Exmouth and Exeter East)",
+      "location": "Exmouth, Devon (constituency office)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "IPSA pay scale",
+      "posted": "2026-11-26",
+      "closes": "2026-12-16",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100848",
+      "summary": "David Reed is the MP for Exmouth and Exeter East and this is the link between his constituency and Westminster offices. The officer leads local campaigns, manages the diary, builds relationships with local stakeholders, writes digital content, handles local press and deals with casework. They want strong writing and communication skills and good knowledge of the area, with social media experience a bonus. It is permanent and starts as soon as possible, needs a driving licence and car, and has a written assessment on 6 January.",
+      "first_seen": "2026-11-30",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [
+          "Campaigns, press and stakeholder work"
+        ],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-crest-advisory-communications-officer",
+      "source": "Web search",
+      "title": "Communications Officer",
+      "company": "Crest Advisory",
+      "location": "London (Shoreditch)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£32,500 – £36,000",
+      "posted": "2026-11-27",
+      "closes": "2026-12-10",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100857",
+      "summary": "Crest Advisory is a crime and justice policy consultancy and think tank. The communications officer supports media monitoring, press office work, social media, desk research and pitches for new client projects. They want strong written communication and research skills, with press office experience a bonus but not essential. It is a six-month fixed-term role with possible extension, applications are by email with a cover letter of up to 600 words, and they review applications on a rolling basis.",
+      "first_seen": "2026-11-30",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Journalism & communications",
+          "Politics & public affairs"
+        ],
+        "pos": [
+          "Comms plus research",
+          "Think-tank setting"
+        ],
         "neg": [],
         "hidden": null,
         "show": true
