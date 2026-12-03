@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:09:39Z",
+  "updated": "2026-12-03T06:08:37Z",
   "jobs": [
     {
       "id": "web-runnymede-trust-research-policy-associate",
@@ -405,6 +405,39 @@
           "Think-tank setting"
         ],
         "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-edward-morello-mp-caseworker-west-dorset",
+      "source": "Web search",
+      "title": "Caseworker (Full Time)",
+      "company": "Edward Morello MP (West Dorset)",
+      "location": "Dorchester, Dorset",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£27,000 – £32,000",
+      "posted": "2026-11-30",
+      "closes": "2027-01-04",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100867",
+      "summary": "Edward Morello is the Liberal Democrat MP for West Dorset and this is a full-time post in his Dorchester constituency office. The caseworker handles constituents' queries from simple questions to complex cases, drafts letters to constituents and agencies, helps run surgeries and researches policy issues. They are particularly interested in school-leavers and recent graduates, and casework experience is desirable but not essential. It starts with a 3-month contract, then becomes permanent by mutual agreement, needs parliamentary security vetting and applications go by email with a CV and covering letter.",
+      "first_seen": "2026-12-03",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [
+          "Explicitly welcomes recent graduates",
+          "Casework and policy research",
+          "Written communication"
+        ],
+        "neg": [
+          "Dorset constituency office, not London",
+          "Initial 3-month contract",
+          "Expects sympathy with Lib Dem values"
+        ],
         "hidden": null,
         "show": true
       }
