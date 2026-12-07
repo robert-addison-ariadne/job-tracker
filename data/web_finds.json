@@ -1,35 +1,6 @@
 {
-  "updated": "2026-12-03T06:08:37Z",
+  "updated": "2026-12-07T06:08:46Z",
   "jobs": [
-    {
-      "id": "web-runnymede-trust-research-policy-associate",
-      "source": "Web search",
-      "title": "Research and Policy Associate",
-      "company": "Runnymede Trust",
-      "location": "London (hybrid, 2 days a week in office)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£39,389",
-      "posted": "2026-11-12",
-      "closes": "2026-12-06",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100733",
-      "summary": "Runnymede Trust is a race equality think tank that produces research and policy influence on inequality. The associate supports research projects, carries out qualitative and quantitative research and evidence synthesis, and writes reports, policy briefings and consultation responses. They are keen on experience in wealth inequality, poverty and economic justice, and the work also covers migration and community safety. It is a permanent hybrid role, with interviews likely in the weeks of 14 or 21 December, and applications go through CharityJob.",
-      "first_seen": "2026-11-16",
-      "fit": {
-        "total": 7,
-        "areas": [
-          "Sustainability & social justice",
-          "Politics & public affairs"
-        ],
-        "pos": [
-          "Inequality and migration research",
-          "Evidence synthesis like the Home Office placement"
-        ],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
     {
       "id": "web-helio-intelligence-policy-analyst",
       "source": "Web search",
@@ -150,35 +121,6 @@
         "neg": [
           "Experience requirements not stated"
         ],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
-      "id": "web-money-mental-health-policy-institute-external-affairs-intern",
-      "source": "Web search",
-      "title": "External Affairs Intern",
-      "company": "Money and Mental Health Policy Institute",
-      "location": "London",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£30,128 a year (pro rata for six months)",
-      "posted": "2026-11-17",
-      "closes": "2026-12-03",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100767",
-      "summary": "The Money and Mental Health Policy Institute is a research and policy charity working to break the link between financial difficulty and mental health problems. This six-month paid training post covers public affairs, campaigning, digital content and events, with structured support for learning. They want someone with confident writing and speaking who can tailor their message to different audiences, and no prior experience is required. It is based in London, with interviews in January and a February 2027 start.",
-      "first_seen": "2026-11-23",
-      "fit": {
-        "total": 7,
-        "areas": [
-          "Not-for-profit (sustainability)",
-          "Politics & public affairs"
-        ],
-        "pos": [
-          "Public affairs and campaigning training role",
-          "No experience required"
-        ],
-        "neg": [],
         "hidden": null,
         "show": true
       }
@@ -438,6 +380,82 @@
           "Initial 3-month contract",
           "Expects sympathy with Lib Dem values"
         ],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-perran-moon-mp-communications-engagement-officer",
+      "source": "Web search",
+      "title": "Communications and Engagement Officer",
+      "company": "Perran Moon MP (Camborne and Redruth)",
+      "location": "Camborne, Cornwall (constituency office)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£28,000 – £30,000",
+      "posted": "2026-12-01",
+      "closes": "2026-12-13",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100874",
+      "summary": "This is the constituency office of the Labour MP for Camborne and Redruth in Cornwall. The role covers press releases, media enquiries, newsletters, the website and social media, plus supporting constituency events and some Parliamentary copy. They want strong writing, an understanding of politics and local issues, and sympathy with Labour's aims; a driving licence and car are needed, and no set years of experience are stated. It is a permanent job with a six-month probation, a start from 1 February 2027, interviews on 16 and 18 December and occasional evening and weekend work.",
+      "first_seen": "2026-12-07",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs",
+          "Journalism & communications"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-ibde-programme-assistant-officer",
+      "source": "Web search",
+      "title": "Programme Assistant / Officer",
+      "company": "International Business and Diplomatic Exchange (IBDE)",
+      "location": "London (2-3 days a week in office)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£30,000 – £34,000",
+      "posted": "2026-12-04",
+      "closes": "2027-01-10",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100891",
+      "summary": "IBDE is a London not-for-profit membership organisation focused on economic diplomacy, trade and investment. The job involves helping plan and run its programme of events and advisory groups, looking after members and working with senior people such as ambassadors and executives. They want a graduate with strong written and spoken communication, good organisation and an interest in international affairs, with no set years of experience. It is permanent, hybrid, applications are reviewed on a rolling basis so it may fill before 10 January, and you apply by emailing a CV and cover letter.",
+      "first_seen": "2026-12-07",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-kilimanjaro-live-marketing-coordinator",
+      "source": "Web search",
+      "title": "Marketing Coordinator",
+      "company": "Kilimanjaro Live",
+      "location": "Farringdon, London",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "",
+      "posted": "2026-11-26",
+      "closes": "2026-12-14",
+      "url": "https://www.musicweek.com/jobs/read/marketing-coordinator/03599",
+      "summary": "Kilimanjaro Live is a UK live music and entertainment promoter working with artists from small venues to stadiums. The coordinator helps deliver smaller digital and print campaigns, checks ticket listings at on-sale, and handles team admin under the Campaign and Marketing Managers. They want someone with some marketing, events or support experience, clear copywriting, strong organisation and enthusiasm for live events. The salary is not stated, and you apply by emailing a CV and cover letter by 14 December.",
+      "first_seen": "2026-12-07",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Music (marketing & comms)"
+        ],
+        "pos": [],
+        "neg": [],
         "hidden": null,
         "show": true
       }
