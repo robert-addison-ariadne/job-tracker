@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:08:42Z",
+  "updated": "2026-12-14T06:08:15Z",
   "jobs": [
     {
       "id": "web-helio-intelligence-policy-analyst",
@@ -56,70 +56,6 @@
         ],
         "neg": [
           "Some places need a local connection"
-        ],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
-      "id": "web-peter-swallow-mp-caseworker-bracknell",
-      "source": "Web search",
-      "title": "Caseworker",
-      "company": "Peter Swallow MP (Bracknell)",
-      "location": "Bracknell",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£26,500 – £32,000",
-      "posted": "2026-11-17",
-      "closes": "2026-12-10",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100772",
-      "summary": "Peter Swallow is the Labour MP for Bracknell and this is a permanent post in his constituency office. The caseworker handles constituents' queries and more complex cases on issues such as housing and SEND, drafts replies, researches the subject areas and reports on enquiry trends to the MP. They want strong writing and communication, analytical skills and sensitivity, and casework experience is desirable but not essential. It is 4 or 5 days a week, interviews are in Bracknell on 18 or 21 December, and applications go by email with a CV and covering letter.",
-      "first_seen": "2026-11-19",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Politics & public affairs",
-          "Sustainability & social justice"
-        ],
-        "pos": [
-          "Casework and research",
-          "Written communication",
-          "Does not require prior casework"
-        ],
-        "neg": [
-          "Wants a start soon after December interviews, before graduation"
-        ],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
-      "id": "web-carers-uk-policy-and-public-affairs-officer",
-      "source": "Web search",
-      "title": "Policy and Public Affairs Officer",
-      "company": "Carers UK",
-      "location": "London",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£33,668 (includes Inner London weighting)",
-      "posted": "2026-11-18",
-      "closes": "2026-12-10",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100777",
-      "summary": "Carers UK is the national charity that campaigns for and supports unpaid carers. The policy and public affairs officer monitors and analyses policy developments, works on key policy and campaign projects and engages with carers. The advert lists no set experience, so it suits someone with strong research and communication skills, though it may favour candidates with some policy experience. It is a permanent full-time London post, with a remote first interview in early January and an in-person second stage; apply through the Carers UK website.",
-      "first_seen": "2026-11-19",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Politics & public affairs",
-          "Sustainability & social justice"
-        ],
-        "pos": [
-          "Policy analysis and public affairs",
-          "Draws on Home Office research experience",
-          "Charity campaigns"
-        ],
-        "neg": [
-          "Experience requirements not stated"
         ],
         "hidden": null,
         "show": true
@@ -183,35 +119,6 @@
       }
     },
     {
-      "id": "web-ck-recruit-junior-account-executive-energy-public-affairs",
-      "source": "Web search",
-      "title": "Junior Account Executive, Energy Public Affairs",
-      "company": "A client of CK Recruit (public affairs agency)",
-      "location": "London",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "",
-      "posted": "2026-11-13",
-      "closes": "2026-12-13",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100745",
-      "summary": "This is a public affairs agency that advises energy-sector organisations on policy and net zero issues. The junior account executive supports account teams with policy monitoring, briefing materials, account coordination and stakeholder engagement. They want an early-career candidate with an internship, placement or similar experience in policy, communications or research, plus clear writing. It is a permanent London role, salary depending on experience, and applications go by emailing a CV to the recruiter.",
-      "first_seen": "2026-11-30",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Politics & public affairs",
-          "Sustainability & social justice"
-        ],
-        "pos": [
-          "Early-career role",
-          "Briefings and stakeholder engagement"
-        ],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
       "id": "web-heat-pump-association-policy-public-affairs-officer",
       "source": "Web search",
       "title": "Policy & Public Affairs Officer",
@@ -268,35 +175,6 @@
       }
     },
     {
-      "id": "web-crest-advisory-communications-officer",
-      "source": "Web search",
-      "title": "Communications Officer",
-      "company": "Crest Advisory",
-      "location": "London (Shoreditch)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£32,500 – £36,000",
-      "posted": "2026-11-27",
-      "closes": "2026-12-10",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100857",
-      "summary": "Crest Advisory is a crime and justice policy consultancy and think tank. The communications officer supports media monitoring, press office work, social media, desk research and pitches for new client projects. They want strong written communication and research skills, with press office experience a bonus but not essential. It is a six-month fixed-term role with possible extension, applications are by email with a cover letter of up to 600 words, and they review applications on a rolling basis.",
-      "first_seen": "2026-11-30",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Journalism & communications",
-          "Politics & public affairs"
-        ],
-        "pos": [
-          "Comms plus research",
-          "Think-tank setting"
-        ],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
       "id": "web-edward-morello-mp-caseworker-west-dorset",
       "source": "Web search",
       "title": "Caseworker (Full Time)",
@@ -330,32 +208,6 @@
       }
     },
     {
-      "id": "web-perran-moon-mp-communications-engagement-officer",
-      "source": "Web search",
-      "title": "Communications and Engagement Officer",
-      "company": "Perran Moon MP (Camborne and Redruth)",
-      "location": "Camborne, Cornwall (constituency office)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£28,000 – £30,000",
-      "posted": "2026-12-01",
-      "closes": "2026-12-13",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100874",
-      "summary": "This is the constituency office of the Labour MP for Camborne and Redruth in Cornwall. The role covers press releases, media enquiries, newsletters, the website and social media, plus supporting constituency events and some Parliamentary copy. They want strong writing, an understanding of politics and local issues, and sympathy with Labour's aims; a driving licence and car are needed, and no set years of experience are stated. It is a permanent job with a six-month probation, a start from 1 February 2027, interviews on 16 and 18 December and occasional evening and weekend work.",
-      "first_seen": "2026-12-07",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Politics & public affairs",
-          "Journalism & communications"
-        ],
-        "pos": [],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
       "id": "web-ibde-programme-assistant-officer",
       "source": "Web search",
       "title": "Programme Assistant / Officer",
@@ -373,31 +225,6 @@
         "total": 6,
         "areas": [
           "Politics & public affairs"
-        ],
-        "pos": [],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
-      "id": "web-kilimanjaro-live-marketing-coordinator",
-      "source": "Web search",
-      "title": "Marketing Coordinator",
-      "company": "Kilimanjaro Live",
-      "location": "Farringdon, London",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "",
-      "posted": "2026-11-26",
-      "closes": "2026-12-14",
-      "url": "https://www.musicweek.com/jobs/read/marketing-coordinator/03599",
-      "summary": "Kilimanjaro Live is a UK live music and entertainment promoter working with artists from small venues to stadiums. The coordinator helps deliver smaller digital and print campaigns, checks ticket listings at on-sale, and handles team admin under the Campaign and Marketing Managers. They want someone with some marketing, events or support experience, clear copywriting, strong organisation and enthusiasm for live events. The salary is not stated, and you apply by emailing a CV and cover letter by 14 December.",
-      "first_seen": "2026-12-07",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Music (marketing & comms)"
         ],
         "pos": [],
         "neg": [],
@@ -433,6 +260,81 @@
         "hidden": null,
         "show": true
       }
+    },
+    {
+      "id": "web-yonder-consulting-associate-research-corporate-affairs-politics",
+      "title": "Associate (Research, Corporate Affairs and Politics)",
+      "company": "Yonder Consulting Limited",
+      "location": "London",
+      "salary_text": "Approx. £30,000",
+      "posted": "2026-12-09",
+      "closes": "2026-12-18",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100926",
+      "summary": "Yonder is a research and strategy consultancy that helps leaders make decisions using research, data science, politics and creative thinking. The Associate supports qualitative and quantitative research for high-profile clients, including desk research, surveys, interviews and discussion guides, and helps run Yonder's panel of MPs. They want someone analytical with an interest in politics and policy, clear communication and good attention to detail, and no prior market research experience is needed because training is provided. It is a permanent role in London and applications are made with a blind CV and cover letter.",
+      "fit": {
+        "total": 7,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      },
+      "source": "Web search",
+      "country": "United Kingdom",
+      "abroad": false,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "web-uma-kumaran-mp-caseworker-stratford-bow",
+      "title": "Caseworker",
+      "company": "Uma Kumaran MP (Stratford and Bow)",
+      "location": "London",
+      "salary_text": "In line with IPSA pay scales",
+      "posted": "2026-12-10",
+      "closes": "2026-12-31",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100933",
+      "summary": "This is the constituency and parliamentary office of the MP for Stratford and Bow. The caseworker handles routine and complex queries from constituents, logs and tracks cases, drafts replies and liaises with councils, government agencies and voluntary groups. They also analyse patterns in enquiries and report them to the MP. They want someone with strong communication skills and empathy, and casework experience from an MP's office, civil service or charity is desirable but not essential. It is a permanent role, with first interviews the week of 4 January.",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      },
+      "source": "Web search",
+      "country": "United Kingdom",
+      "abroad": false,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "web-emma-reynolds-mp-caseworker-wycombe",
+      "title": "Caseworker",
+      "company": "Emma Reynolds MP (Wycombe)",
+      "location": "High Wycombe, Buckinghamshire",
+      "salary_text": "£26,039 – £32,000",
+      "posted": "2026-12-11",
+      "closes": "2027-01-08",
+      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100938",
+      "summary": "This is the constituency office of the MP for Wycombe. The caseworker manages a high volume of constituent cases, works with agencies, councils and voluntary groups to resolve them, spots trends for campaigns and drafts correspondence for the MP. They want someone organised and empathetic with strong written communication, and experience in local government or the third sector is desirable. It is a permanent full-time role based in the Wycombe office with about one home-working day a week, and applicants need to be sympathetic to Labour Party values.",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      },
+      "source": "Web search",
+      "country": "United Kingdom",
+      "abroad": false,
+      "first_seen": "2026-12-14"
     }
   ]
 }
