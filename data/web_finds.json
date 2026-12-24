@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:08:11Z",
+  "updated": "2026-12-24T06:08:03Z",
   "jobs": [
     {
       "id": "web-helio-intelligence-policy-analyst",
@@ -257,37 +257,6 @@
       "first_seen": "2026-12-14"
     },
     {
-      "id": "web-environmental-justice-foundation-ocean-research-assistant",
-      "source": "Web search",
-      "title": "Ocean Research Assistant",
-      "company": "Environmental Justice Foundation",
-      "location": "London (hybrid)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£28,000 – £35,000",
-      "posted": "2026-11-23",
-      "closes": "2026-12-23",
-      "url": "https://www.charityjob.co.uk/jobs/environmental-justice-foundation/ocean-research-assistant/1091848",
-      "summary": "The Environmental Justice Foundation is a charity that investigates and campaigns against environmental destruction and the human rights abuses linked to it. The assistant analyses data on illegal fishing and related abuses, helps write policy briefings and reports, and feeds the findings to the advocacy and communications teams. They want someone with strong research and writing skills and attention to detail, with no set degree or years of experience. It is a full-time permanent London role with at least three office days a week, applied for with a CV and a two-page personal statement.",
-      "first_seen": "2026-12-17",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Not-for-profit (sustainability)",
-          "Sustainability & social justice"
-        ],
-        "pos": [
-          "Policy briefings and research",
-          "Human rights and environmental justice focus"
-        ],
-        "neg": [
-          "Some satellite and data-tracking work"
-        ],
-        "hidden": null,
-        "show": true
-      }
-    },
-    {
       "id": "web-charlie-maynard-mp-parliamentary-assistant",
       "source": "Web search",
       "title": "Parliamentary Assistant",
@@ -305,6 +274,31 @@
         "total": 7,
         "areas": [
           "Politics & public affairs"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-financial-times-paul-mcclean-graduate-trainee-programme",
+      "source": "Web search",
+      "title": "Paul McClean Graduate Trainee Programme (journalism)",
+      "company": "Financial Times",
+      "location": "London (onsite at least 3 days a week)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£33,000 (first year)",
+      "posted": "",
+      "closes": "2027-01-07",
+      "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5059983101",
+      "summary": "The Financial Times is a global business and economics news organisation. This three-year scheme trains entry-level journalists through eight weeks of in-house training, then four six-month placements on different news desks, including one overseas. They want final-year students and recent graduates from any subject, with strong written English and curiosity about news, economics and politics. It is a full-time contract starting 6 September 2027, with interviews in mid-March 2027.",
+      "first_seen": "2026-12-24",
+      "fit": {
+        "total": 8,
+        "areas": [
+          "Journalism & communications"
         ],
         "pos": [],
         "neg": [],
