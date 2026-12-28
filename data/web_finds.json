@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:08:03Z",
+  "updated": "2026-12-28T06:08:47Z",
   "jobs": [
     {
       "id": "web-helio-intelligence-policy-analyst",
@@ -299,6 +299,56 @@
         "total": 8,
         "areas": [
           "Journalism & communications"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-fgs-global-uk-graduate-programme-public-affairs",
+      "source": "Web search",
+      "title": "2027 UK Graduate Programme (Public Affairs pathway)",
+      "company": "FGS Global",
+      "location": "London",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "",
+      "posted": "",
+      "closes": "2027-01-15",
+      "url": "https://fgsglobal.com/join-us/uk-graduate-programme",
+      "summary": "FGS Global is a strategic communications and public affairs consultancy that advises organisations on how to engage governments, regulators and the public. Graduates join full-time in September 2027 and, after two weeks of joint training, follow a six-month structured training and mentoring programme, with a Public Affairs and policy pathway helping clients navigate the UK political environment. They want strong communicators with native-standard English and the right to work in the UK; no prior Westminster knowledge is needed. Applications start with a presentation task and CV, then virtual interviews in February 2027 and an in-person assessment day in London on 23 April 2027.",
+      "first_seen": "2026-12-28",
+      "fit": {
+        "total": 7,
+        "areas": [
+          "Politics & public affairs"
+        ],
+        "pos": [],
+        "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-refugees-at-home-engagement-coordinator",
+      "source": "Web search",
+      "title": "Engagement Coordinator",
+      "company": "Refugees At Home",
+      "location": "Brixton, London (hybrid)",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "£29,000",
+      "posted": "2026-12-18",
+      "closes": "2027-01-05",
+      "url": "https://www.charityjob.co.uk/jobs/refugees-at-home/engagement-coordinator/1094459",
+      "summary": "Refugees At Home is a London charity that matches people with spare rooms to refugees and asylum seekers who need somewhere to stay. The role involves processing host applications, recruiting new hosts through networking and events, supporting hosts, and setting up local hubs. They want a confident, friendly communicator who is starting their career in the charity sector and shares the charity's mission. It is full-time and permanent, with three days a week in the Brixton office, and a cover letter is required.",
+      "first_seen": "2026-12-28",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Sustainability & social justice"
         ],
         "pos": [],
         "neg": [],
