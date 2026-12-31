@@ -1,34 +1,6 @@
 {
-  "updated": "2026-12-28T06:08:47Z",
+  "updated": "2026-12-31T06:08:28Z",
   "jobs": [
-    {
-      "id": "web-helio-intelligence-policy-analyst",
-      "source": "Web search",
-      "title": "Policy Analyst",
-      "company": "Helio Intelligence",
-      "location": "London",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "£29,000+",
-      "posted": "2026-11-13",
-      "closes": "2026-12-31",
-      "url": "https://heliointelligence.careers.hibob.com/jobs/f6beb493-333e-481b-979f-72c5eb02a9f1/apply",
-      "summary": "Helio Intelligence provides political monitoring and intelligence to clients. The analyst covers Parliament, committees and government announcements, researches government priorities and legislation, and writes alerts, reports and briefings, acting as first contact for a client portfolio. They want a graduate with at least a year in a political, public affairs or policy role, which the Home Office placement would cover, plus strong writing and client-facing skills. It is a permanent London role starting as soon as possible, applied for through an online form.",
-      "first_seen": "2026-11-16",
-      "fit": {
-        "total": 7,
-        "areas": [
-          "Politics & public affairs"
-        ],
-        "pos": [
-          "Policy analysis and briefings",
-          "Client engagement"
-        ],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
-    },
     {
       "id": "web-impact-local-government-graduate-programme-cohort-29",
       "source": "Web search",
@@ -207,31 +179,6 @@
       }
     },
     {
-      "id": "web-uma-kumaran-mp-caseworker-stratford-bow",
-      "title": "Caseworker",
-      "company": "Uma Kumaran MP (Stratford and Bow)",
-      "location": "London",
-      "salary_text": "In line with IPSA pay scales",
-      "posted": "2026-12-10",
-      "closes": "2026-12-31",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100933",
-      "summary": "This is the constituency and parliamentary office of the MP for Stratford and Bow. The caseworker handles routine and complex queries from constituents, logs and tracks cases, drafts replies and liaises with councils, government agencies and voluntary groups. They also analyse patterns in enquiries and report them to the MP. They want someone with strong communication skills and empathy, and casework experience from an MP's office, civil service or charity is desirable but not essential. It is a permanent role, with first interviews the week of 4 January.",
-      "fit": {
-        "total": 6,
-        "areas": [
-          "Politics & public affairs"
-        ],
-        "pos": [],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      },
-      "source": "Web search",
-      "country": "United Kingdom",
-      "abroad": false,
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "web-emma-reynolds-mp-caseworker-wycombe",
       "title": "Caseworker",
       "company": "Emma Reynolds MP (Wycombe)",
@@ -255,31 +202,6 @@
       "country": "United Kingdom",
       "abroad": false,
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "web-charlie-maynard-mp-parliamentary-assistant",
-      "source": "Web search",
-      "title": "Parliamentary Assistant",
-      "company": "Charlie Maynard MP (Witney)",
-      "location": "London (Westminster)",
-      "country": "United Kingdom",
-      "abroad": false,
-      "salary_text": "",
-      "posted": "2026-12-18",
-      "closes": "2026-12-30",
-      "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100984",
-      "summary": "Charlie Maynard is the Liberal Democrat MP for Witney in Oxfordshire. The Parliamentary Assistant drafts speeches, correspondence, briefings and parliamentary questions, supports policy casework and manages the diary and inbox in his Westminster office. No specific years of experience are required, but strong research, writing and communication skills and an interest in politics are, along with sympathy for Liberal Democrat values. It is a permanent role starting mid-March 2027 on IPSA pay scales; applications are by emailed CV and a one-page covering letter, and the office may close the advert early.",
-      "first_seen": "2026-12-21",
-      "fit": {
-        "total": 7,
-        "areas": [
-          "Politics & public affairs"
-        ],
-        "pos": [],
-        "neg": [],
-        "hidden": null,
-        "show": true
-      }
     },
     {
       "id": "web-financial-times-paul-mcclean-graduate-trainee-programme",
@@ -352,6 +274,36 @@
         ],
         "pos": [],
         "neg": [],
+        "hidden": null,
+        "show": true
+      }
+    },
+    {
+      "id": "web-warp-records-marketing-audience-insights-analyst",
+      "source": "Web search",
+      "title": "Marketing & Audience Insights Analyst",
+      "company": "Warp Records",
+      "location": "London",
+      "country": "United Kingdom",
+      "abroad": false,
+      "salary_text": "",
+      "posted": "",
+      "closes": "2027-02-16",
+      "url": "https://www.musicbusinessworldwide.com/jobs/job/9184/",
+      "summary": "Warp is an independent record label home to a roster of artists. The analyst combines streaming, social, sales and marketing data to show who is listening and how they discover music, then turns it into clear recommendations on campaigns, release strategy and artist development. They want someone who can spot trends, add cultural context and explain complex analysis to marketing, A&R and streaming colleagues, and the advert states no set years of experience. It is a full-time London role, the salary is not given, and the listing expires on 16 February 2027.",
+      "first_seen": "2026-12-31",
+      "fit": {
+        "total": 6,
+        "areas": [
+          "Music (marketing & comms)"
+        ],
+        "pos": [
+          "Independent label analyst role",
+          "Turns research into recommendations"
+        ],
+        "neg": [
+          "Salary and experience level not stated"
+        ],
         "hidden": null,
         "show": true
       }
